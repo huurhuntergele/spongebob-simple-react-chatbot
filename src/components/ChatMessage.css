@@ -1,0 +1,50 @@
+.user-message-container{
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  
+}
+
+
+
+.robot-message-container{
+  display: flex;
+  align-items: start;
+  justify-content: left;
+  margin: 20px 10px;
+}
+
+.user-image{
+  display: flex;
+  width: 45px;
+  height: 45px;
+  border-radius: 100px;
+}
+
+.user-text{
+  margin: 0px 20px;
+  padding: 10px 10px;
+  border-radius: 10px;
+  background-color: aquamarine;
+  max-width: 300px;
+
+}
+
+.robot-text{
+  margin: 0px 20px;
+  padding: 10px 10px;
+  border-radius: 10px;
+  background-color: rgb(255, 251, 12);
+  max-width: 300px;
+}
+
+.loading-spinner{
+  height: 40px;
+  margin: -15px;
+}
+
+.chat-time{
+  margin: 0;
+  font-size: 13px;
+  color: blueviolet;
+}

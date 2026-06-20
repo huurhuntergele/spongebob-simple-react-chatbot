@@ -1,0 +1,31 @@
+
+
+.app-container{
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  height: 100dvh;
+  
+}
+
+
+
+
+
+
+
+
+
+.welcome-container {
+  display: flex;
+  flex-grow : 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-text{
+  color: rgb(132, 0, 158);
+  font-weight: bold;
+}
